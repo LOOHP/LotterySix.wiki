@@ -1,3 +1,3 @@
 Welcome to the LotterySix wiki!
 
-**Lottery Explanation**
+### [LotterySix Draw & Prizes Explaination](https://github.com/LOOHP/LotterySix/wiki/LotterySix-Draw-&-Prizes-Explaination)
