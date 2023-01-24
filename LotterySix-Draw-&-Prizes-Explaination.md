@@ -7,7 +7,7 @@ A single unit bet is the fixed amount set in the config, which defaults to $10. 
 
 Whilst the bottom four divisions are fixed prize amounts, the top three divisions all have prizes that vary depending on how much money ends up in the prize fund from bet sales and how many winners are in that division. The total prize fund for the division will be divided amongst all the winners of the division equally, with those that won using a partial unit investment winning their corresponding amount. The table below shows how the prize in each division is calculated.
 
-**The total draw prize fund** is the **carry-over fund + amount of bet sales deduced * `TaxPercentage` set in the config** (defaults to 0.25). The prizes in the 4th, 5th, 6th and 7th divisions paid out are deduced from the **amount of bet sales**. The total draw prize fund or the `LowestTopPlacesPrize` amount set in the config (whichever is higher) is then split into the top three prize divisions: 45% for the 1st division, 15% for the 2nd division and the remaining 40% for the 3rd division.
+**The total draw prize fund** is the **carry-over fund + amount of bet sales deduced * `TaxPercentage` set in the config** (defaults to 0.25). The prizes in the 4th, 5th, 6th and 7th divisions paid out are deduced from the **amount of bet sales**. **The total draw prize fund or the `LowestTopPlacesPrize` amount set in the config (whichever is higher)** is then split into the top three prize divisions: 45% for the 1st division, 15% for the 2nd division and the remaining 40% for the 3rd division.
 
 ## Prizes Allocation
 Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
