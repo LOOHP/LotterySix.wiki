@@ -1,7 +1,7 @@
 ## Overview
 **LotterySix** is inspired by the lottery game "[**Mark Six**](https://en.wikipedia.org/wiki/Mark_Six)" by the [**Hong Kong Jockey Club**](https://en.wikipedia.org/wiki/Hong_Kong_Jockey_Club).
 
-Each LotterySix draw has seven prize divisions, ranging from the jackpot in the 1st division for matching all 6 main numbers to a fixed prize of HK$40 in the 7th division for matching just 3 of the main numbers drawn. Each draw also has fixed prizes in the 4th, 5th and 6th divisions respectively.
+Each LotterySix draw has seven prize divisions, ranging from the jackpot in the 1st division for matching all 6 main numbers to a fixed prize of $(N * 4) in the 7th division for matching just 3 of the main numbers drawn. Each draw also has fixed prizes in the 4th, 5th and 6th divisions respectively.
 
 A single unit bet is the fixed amount set in the config, which defaults to $10. During each round, **6 distinct numbers are chosen at random**, with an **additional "special number"** after that.
 
