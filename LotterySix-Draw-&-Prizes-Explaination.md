@@ -105,7 +105,7 @@ No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per be
 22 | 26,334 | 263,340
 48 | 1,712,304 | 17,123,040
 
-### 2 Banker With
+### 2 Bankers With
 No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
 -- | -- | --
 5 | 5 | 50
@@ -128,7 +128,7 @@ No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per be
 47 | 178,365 | 1,783,650
 
 
-### 3 Banker With
+### 3 Bankers With
 No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
 -- | -- | --
 4 | 4 | 40
@@ -150,7 +150,7 @@ No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per be
 20 | 1,140 | 11,400
 46 | 15,180 | 151,800
 
-### 4 Banker With
+### 4 Bankers With
 No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
 -- | -- | --
 3 | 3 | 30
@@ -172,7 +172,7 @@ No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per be
 19 | 171 | 1,710
 45 | 990 | 9,900
 
-### 5 Banker With
+### 5 Bankers With
 No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
 -- | -- | --
 2 | 2 | 20
