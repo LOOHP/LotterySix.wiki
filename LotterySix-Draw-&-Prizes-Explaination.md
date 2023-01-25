@@ -23,3 +23,172 @@ Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
 *^If `NumberOfChoices` in the config is set to 49, for example*<br>
 *\*N refers to the fixed price of 1 unit bet*<br>
 *\*T refers to the total draw prize fund*
+
+## Entry Types
+
+The unit investment for each LotterySix Entry is $10 (Can be changed in the config) with several types of entry available for selection.
+
+### Single Entry
+Choose 6 different numbers<br>
+Simplest to understand, recommended for first-time players
+
+### Multiple Entry
+Choose 7 or more different numbers<br>
+Example: If seven numbers 1, 2, 3, 4, 5, 6 and 7 are selected, it can be split into seven single entries as below:
+| Placed Bets |
+| -- |
+| 1+2+3+4+5+6 |
+| 1+2+3+4+5+7 |
+| 1+2+3+4+6+7 |
+| 1+2+3+5+6+7 |
+| 1+2+4+5+6+7 |
+| 1+3+4+5+6+7 |
+| 2+3+4+5+6+7 |
+
+### Banker Entry
+Choose one to five number(s) as banker(s), with other numbers selected as legs<br>
+Example: If two bankers 1 and 2 with leg numbers 3,4,5,6 and 7 are selected, breakdown of the selections in a 2-banker-and-5-leg-number entry is:'
+| Bankers | Legs |
+| 1+2 | 3+4+5+6 |
+| 1+2 | 3+4+5+7 |
+| 1+2 | 3+4+6+7 |
+| 1+2 | 3+5+6+7 |
+| 1+2 | 4+5+6+7 |
+
+### Random Entry
+No idea what numbers to pick?<br>
+Let the computer pick 6 random numbers for you!
+
+## Entry Investment Tables
+### Multiple Entry
+Total Selections | No. of Entries | Total Investment (Assuming $10 per bet)
+-- | -- | --
+7 | 7 | 70
+8 | 28 | 280
+9 | 84 | 840
+10 | 210 | 2,100
+11 | 462 | 4,620
+12 | 924 | 9,240
+13 | 1,716 | 17,160
+14 | 3,003 | 30,030
+15 | 5,005 | 50,050
+16 | 8,008 | 80,080
+17 | 12,376 | 123,760
+18 | 18,564 | 185,640
+19 | 27,132 | 271,320
+20 | 38,760 | 387,600
+21 | 54,264 | 542,640
+22 | 74,613 | 746,130
+23 | 100,947 | 1,009,470
+49 | 13,983,816 | 139,838,160
+
+### 1 Banker With
+No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
+-- | -- | --
+6 | 6 | 60
+7 | 21 | 210
+8 | 56 | 560
+9 | 126 | 1,260
+10 | 252 | 2,520
+11 | 462 | 4,620
+12 | 792 | 7,920
+13 | 1,287 | 12,870
+14 | 2,002 | 20,020
+15 | 3,003 | 30,030
+16 | 4,368 | 43,680
+17 | 6,188 | 61,880
+18 | 8,568 | 85,680
+19 | 11,628 | 116,280
+20 | 15,504 | 155,040
+21 | 20,349 | 203,490
+22 | 26,334 | 263,340
+48 | 1,712,304 | 17,123,040
+
+### 2 Banker With
+No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
+-- | -- | --
+5 | 5 | 50
+6 | 15 | 150
+7 | 35 | 350
+8 | 70 | 700
+9 | 126 | 1,260
+10 | 210 | 2,100
+11 | 330 | 3,300
+12 | 495 | 4,950
+13 | 715 | 7,150
+14 | 1,001 | 10,010
+15 | 1,365 | 13,650
+16 | 1,820 | 18,200
+17 | 2,380 | 23,800
+18 | 3,060 | 30,600
+19 | 3,876 | 38,760
+20 | 4,845 | 48,450
+21 | 5,985 | 59,850
+47 | 178,365 | 1,783,650
+
+
+### 3 Banker With
+No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
+-- | -- | --
+4 | 4 | 40
+5 | 10 | 100
+6 | 20 | 200
+7 | 35 | 350
+8 | 56 | 560
+9 | 84 | 840
+10 | 120 | 1,200
+11 | 165 | 1,650
+12 | 220 | 2,200
+13 | 286 | 2,860
+14 | 364 | 3,640
+15 | 455 | 4,550
+16 | 560 | 5,600
+17 | 680 | 6,800
+18 | 816 | 8,160
+19 | 969 | 9,690
+20 | 1,140 | 11,400
+46 | 15,180 | 151,800
+
+### 4 Banker With
+No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
+-- | -- | --
+3 | 3 | 30
+4 | 6 | 60
+5 | 10 | 100
+6 | 15 | 150
+7 | 21 | 210
+8 | 28 | 280
+9 | 36 | 360
+10 | 45 | 450
+11 | 55 | 550
+12 | 66 | 660
+13 | 78 | 780
+14 | 91 | 910
+15 | 105 | 1,050
+16 | 120 | 1,200
+17 | 136 | 1,360
+18 | 153 | 1,530
+19 | 171 | 1,710
+45 | 990 | 9,900
+
+### 5 Banker With
+No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per bet)
+-- | -- | --
+2 | 2 | 20
+3 | 3 | 30
+4 | 4 | 40
+5 | 5 | 50
+6 | 6 | 60
+7 | 7 | 70
+8 | 8 | 80
+9 | 9 | 90
+10 | 10 | 100
+11 | 11 | 110
+12 | 12 | 120
+13 | 13 | 130
+14 | 14 | 140
+15 | 15 | 150
+16 | 16 | 160
+17 | 17 | 170
+18 | 18 | 180
+44 | 44 | 440
