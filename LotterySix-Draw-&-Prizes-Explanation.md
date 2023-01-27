@@ -24,9 +24,12 @@ Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
 *\*N refers to the fixed price of 1 unit bet*<br>
 *\*T refers to the total draw prize fund*
 
-## Entry Types
+## Partial Unit Bets
+Partial Unit Investment of $5 (Assuming $10 per bet)<br>
+Applicable to **Multiple** and **Banker** entries. All Prizes will be paid based on the fraction that the Partial Unit Bet bears to the Unit Bet.
 
-The unit investment for each LotterySix Entry is $10 (Can be changed in the config) with several types of entry available for selection.
+## Entry Types
+The unit investment for each LotterySix Entry is $10 (Which can be changed in the config) with several types of entry available for selection.
 
 ### Single Entry
 Choose 6 different numbers<br>
