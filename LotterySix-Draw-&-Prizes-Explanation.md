@@ -198,4 +198,4 @@ No. of Other Selections | No. of Entries | Total Investment (Assuming $10 per be
 44 | 44 | 440
 
 ## Disclaimer
-Many jurisdictions have regulations against "Game of Chance" (Such as loot boxes, or lotteries) even in online games. Please make sure your server follows those relevant regulations. LotterySix is not responsible for how each server uses our content.
+Many jurisdictions have regulations against "Game of Chance" (Such as loot boxes, or lotteries) with real-world monetary value. Please make sure your server follows those relevant regulations. LotterySix is just for fun and is not responsible for how each server uses our content.
