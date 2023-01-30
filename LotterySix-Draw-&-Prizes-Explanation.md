@@ -50,7 +50,7 @@ Example: If seven numbers 1, 2, 3, 4, 5, 6 and 7 are selected, it can be split i
 
 ### Banker Entry
 Choose one to five number(s) as banker(s), with other numbers selected as legs<br>
-Example: If two bankers 1 and 2 with leg numbers 3,4,5,6 and 7 are selected, breakdown of the selections in a 2-banker-and-5-leg-number entry is:'
+Example: If two bankers 1 and 2 with leg numbers 3,4,5,6 and 7 are selected, the breakdown of the selections in a 2-banker-and-5-leg-number entry is:
 | Bankers | Legs |
 | -- | -- |
 | 1+2 | 3+4+5+6 |
