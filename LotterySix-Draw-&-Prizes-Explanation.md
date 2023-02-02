@@ -9,7 +9,7 @@ Whilst the bottom four divisions are fixed prize amounts, the top three division
 
 **The total draw prize fund** is the **carry-over fund + amount of bet sales deduced * `TaxPercentage` set in the config** (defaults to 0.25). The prizes in the 4th, 5th, 6th and 7th divisions paid out are deduced from the **amount of bet sales**. **The total draw prize fund or the `LowestTopPlacesPrize` amount set in the config (whichever is higher)** is then split into the top three prize divisions: 45% for the 1st division, 15% for the 2nd division and the remaining 40% for the 3rd division.
 
-## Prizes Allocation
+## Prizes Allocation & Odds
 Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
 -- | -- | -- | --
 1st | 6 | $(T * 45%) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/599235d09c80bdb57a55102b9da54dfa5ff29fe7)
