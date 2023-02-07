@@ -7,7 +7,24 @@ A single unit bet is the fixed amount set in the config, which defaults to $10. 
 
 Whilst the bottom four divisions are fixed prize amounts, the top three divisions all have prizes that vary depending on how much money ends up in the prize fund from bet sales and how many winners are in that division. The total prize fund for the division will be divided amongst all the winners of the division equally, with those that won using a partial unit investment winning their corresponding amount. The table below shows how the prize in each division is calculated.
 
-**The total draw prize fund** is the **(`LowestTopPlacesPrize` / 2) + carry-over fund + amount of bet sales deduced * `TaxPercentage` set in the config** (defaults to 0.25). The prizes in the 4th, 5th, 6th and 7th divisions paid out are deduced from the **amount of bet sales**. **The total draw prize fund or the `LowestTopPlacesPrize` amount set in the config (whichever is higher)** is then split into the top three prize divisions: 45% for the 1st division, 15% for the 2nd division and the remaining 40% for the 3rd division.
+**The top divisions (1st - 3rd) prize fund** is calculated in one of the two ways, **whichever is higher**
+- `Lowest Top Places Prize*` / 2 + `Carry Over Fund^` + `Amount Received from Ticket Sales` * (1 - `Tax Percentage#`)
+- `Lowest Top Places Prize*`
+
+**`Lowest Top Places Prize` is a value set in the config*<br>
+*^`Carry Over Fund` is the remaining prize money not given out for the top divisions due to the lack of a unit winner in that division in the previous round*<br>
+*#`Tax Percentage` is a value set in the config*
+
+It is then split into the top three prize divisions: **45% for the 1st division**, **15% for the 2nd division** and the remaining **40% for the 3rd division**. 
+
+If there are no winners in the 3rd division, the prize money for that tier is reallocated to the 1st and 2nd divisions as follows:
+- If there are no 2nd division winners as well, 100% of 3rd division prize money will be reallocated to the 1st division
+- Else, if there are no 1st division winners as well, 100% of 3rd division prize money will be reallocated to the 2nd division
+- Else, 75% and 25% of 3rd division prize money will be reallocated to the 1st and 2nd division respectively
+
+If there are no winners in the 1st or 2nd division, the prize money for that tier will be moved to the `Carry Over Fund` for the next round. 
+
+If there is less than 1 unit of a winning bet in the 1st, 2nd or 3rd division, the remaining portion of the prize money not given out will also be moved to the `Carry Over Fund` for the next round. 
 
 ## Prizes Allocation & Odds
 Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
