@@ -26,6 +26,16 @@ If there are no winners in the 1st or 2nd division, the prize money for that tie
 
 If there is less than 1 unit of a winning bet in the 1st, 2nd or 3rd division, the remaining portion of the prize money not given out will also be moved to the `Carry Over Fund` for the next round. 
 
+After allocating prize money for all the divisions, these rules will then be checked
+- 1st division prize per unit bet must be 2 times higher than the 2nd division prize per unit bet
+- 2nd division prize per unit bet must be 2 times higher than the 3rd division prize per unit bet
+- 3rd division prize per unit bet must be 2 times higher than the 4th division prize per unit bet
+- 4th division prize per unit bet must be 15 times higher than the 5th division prize per unit bet
+- 5th division prize per unit bet must be 2 times higher than the 6th division prize per unit bet
+- 6th division prize per unit bet must be 8 times higher than the 7th division prize per unit bet
+
+If these rules are not satisfied, the prize per unit bet of that tier will be lowered. If the reduced prize money is from the 2nd or 3rd division, they will be added to the `Carry Over Fund` for the next round. 
+
 ## Prizes Allocation & Odds
 Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
 -- | -- | -- | --
