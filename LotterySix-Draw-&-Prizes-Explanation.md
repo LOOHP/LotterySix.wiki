@@ -37,6 +37,9 @@ After allocating prize money for all the divisions, these rules will then be che
 If these rules are not satisfied, the prize per unit bet of that tier will be lowered. If the reduced prize money is from the 2nd or 3rd division, they will be added to the `Carry Over Fund` for the next round. 
 
 ## Prizes Allocation & Odds
+
+### [Prizes Allocation and Odds Calculator](https://loohpjames.com/lotterysixcal/)
+
 Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
 -- | -- | -- | --
 1st | 6 | $(T * 45%) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/599235d09c80bdb57a55102b9da54dfa5ff29fe7)
