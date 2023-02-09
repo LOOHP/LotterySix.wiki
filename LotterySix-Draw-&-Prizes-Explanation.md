@@ -38,7 +38,7 @@ If these rules are not satisfied, the prize per unit bet of that tier will be lo
 
 ## Prizes Allocation & Odds
 
-### [Prizes Allocation and Odds Calculator](https://loohpjames.com/lotterysixcal/)
+### [Prizes Allocation and Odds Calculator](https://loohpjames.com/lotterysixcal/en/)
 
 Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
 -- | -- | -- | --
