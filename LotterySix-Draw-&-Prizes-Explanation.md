@@ -15,7 +15,11 @@ Whilst the bottom four divisions are fixed prize amounts, the top three division
 *^`Carry Over Fund` is the remaining prize money not given out for the top divisions due to the lack of a unit winner in that division in the previous round*<br>
 *#`Tax Percentage` is a value set in the config*
 
-It is then split into the top three prize divisions: **45% for the 1st division**, **15% for the 2nd division** and the remaining **40% for the 3rd division**. 
+It is then split into the top three prize divisions: **45% for the 1st division**, **15-40% for the 2nd division** and the remaining **0-40% for the 3rd division**. 55% is shared between 2nd division and 3rd division, the actual percentage is adjusted within the bounds of each group as follows:
+- The prize money (55%) shared between 2nd and 3rd place winners will be shared evenly with 2nd place winners weighted 2.6 and 3rd places weighted 1.
+- If less than 1 unit bet won in 2nd or 3rd place, it will be treated as if 1 unit bet won in that division, and prizes allocated to this "winner that doesn't exist" will be moved into the carryover fund.
+- Each division (2nd or 3rd) with all their winners combined can only be allocated a maximum of 40%, if it is exceeded, the extra bit will be moved to the carryover fund
+- 2nd division with all their winners combined must be allocated at least 15%
 
 If there are no winners in the 3rd division, the prize money for that tier is reallocated to the 1st and 2nd divisions as follows:
 - If there are no 2nd division winners as well, 100% of 3rd division prize money will be reallocated to the 1st division
@@ -42,17 +46,17 @@ If these rules are not satisfied, the prize per unit bet of that tier will be lo
 
 ## Prizes Allocation & Odds
 
-Prize Tier | Numbers Matched | Prize Fund Allocation | Odds^
+Prize Tier | Numbers Matched | Prize Fund Allocation | Chance^
 -- | -- | -- | --
 1st | 6 | $(T * 45%) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/599235d09c80bdb57a55102b9da54dfa5ff29fe7)
-2nd | 5 + Special Number | $(T * 15%) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/13ec1e119c67c07e666ce4d48495f87d48274b0e)
-3rd | 5 | $(T * 40%) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/98d57e75f6a5935caa58d6e021af2acea7dfe9ee)
+2nd | 5 + Special Number | $(T * 0-40%) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/13ec1e119c67c07e666ce4d48495f87d48274b0e)
+3rd | 5 | $(T * 15-40%) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/98d57e75f6a5935caa58d6e021af2acea7dfe9ee)
 4th | 4 + Special Number | Fixed prize of $(N * 960) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/8c17ab546682dcfa7d87fd84f631192b0a0607ea)
 5th | 4 | Fixed prize of $(N * 64) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/a0d4380d887d30ee30dac14c861747e45120a7a0)
 6th | 3 + Special Number | Fixed prize of $(N * 32) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/061ac6d62bec0d386b2f7f7c454d81291c9cfb09)
 7th | 3 | Fixed prize of $(N * 4) | ![i](https://wikimedia.org/api/rest_v1/media/math/render/svg/23c346a43f64bef9d8d64713be56b623bc69a332)
 
-*^If `NumberOfChoices` in the config is set to 49, for example*<br>
+*^Assuming 49 numbers are used*<br>
 *\*N refers to the fixed price of 1 unit bet*<br>
 *\*T refers to the total draw prize fund*
 
