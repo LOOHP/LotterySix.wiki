@@ -1,3 +1,8 @@
+## Prizes Allocation and Odds Calculator
+An interactive calculator for prize allocation, prize qualification, chance and bet prices.
+- [English](https://loohpjames.com/lotterysixcal/en/)
+- [中文](https://loohpjames.com/lotterysixcal/ch/)
+
 ## Overview
 **LotterySix** is inspired by the lottery game "[**Mark Six**](https://en.wikipedia.org/wiki/Mark_Six)" by the [**Hong Kong Jockey Club**](https://en.wikipedia.org/wiki/Hong_Kong_Jockey_Club).
 
@@ -39,10 +44,6 @@ After allocating prize money for all the divisions, these rules will then be che
 - 6th division prize per unit bet must be 8 times higher than the 7th division prize per unit bet
 
 If these rules are not satisfied, the prize per unit bet of that tier will be lowered. If the reduced prize money is from the 2nd or 3rd division, they will be added to the `Carry Over Fund` for the next round. 
-
-## Prizes Allocation and Odds Calculator
-- [English](https://loohpjames.com/lotterysixcal/en/)
-- [中文](https://loohpjames.com/lotterysixcal/ch/)
 
 ## Prizes Allocation & Odds
 
