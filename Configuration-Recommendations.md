@@ -1,8 +1,12 @@
-## Configuration Recommendations
-### Overview
+## Prizes Allocation and Odds Calculator
+An interactive calculator for prize allocation, prize qualification, chance and bet prices.
+- [English](https://loohpjames.com/lotterysixcal/en/)
+- [中文](https://loohpjames.com/lotterysixcal/ch/)
+
+## Overview
 Recommendations made on this page are related to the `LotterySix` section of the config, they are the main settings for your LotterSix games.
 
-### Scheduling Games
+## Scheduling Games
 ```yaml
 LotterySix:
   #CornJob expression, https://crontab.guru/
@@ -26,7 +30,7 @@ These three settings control how LotterySix games are automatically scheduled. F
 
 In the default config above, for example, a game is started at 22:00 at night every Tuesday, Thursday and Saturday, and ends at 1800 seconds (30 minutes) before the next scheduled game begins. In other words, if a game started at 22:00 on a Tuesday, it will end at 21:30 on the following Thursday.
 
-### Betting Price
+## Betting Price
 ```yaml
 LotterySix:
   # This must be a positive EVEN integer
@@ -35,7 +39,7 @@ LotterySix:
 ```
 This controls how much a unit bet (or in other words, 1 bet) costs. It must be a **positive EVEN integer**.
 
-### Game Chance (Odds)
+## Game Chance (Odds)
 ```yaml
 LotterySix:
   # Number Of Number Choices, Starting from 1, Inclusive
@@ -46,7 +50,7 @@ LotterySix:
 This controls the range of numbers players can choose from when placing their bets. This directly influences the chance of your LotterySix games. (How easy/hard it is to win prizes)<br>
 You can use the [LotterySix Calculator](https://loohpjames.com/lotterysixcal/) to choose the range of numbers for your server, it will show you what are the odds of each prize tier for any given `NumberOfChoices`.
 
-### Prize Calculation
+## Prize Calculation
 ```yaml
 LotterySix:
   # The lowest prize allocation for winning the top three tiers
@@ -70,7 +74,7 @@ This controls the prize money allocation and how the prize money is calculated, 
 You can again use the [LotterySix Calculator](https://loohpjames.com/lotterysixcal/), input your `PricePerBet` and `NumberOfChoices` then click the **Recommended Lowest Top Prize Cal.**, it will suggest a good `LowestTopPlacesPrize` for you.<br>
 For more information on how prize calculation works, [you can read this page](https://github.com/LOOHP/LotterySix/wiki/LotterySix-Draw-&-Prizes-Explanation).
 
-### Carry-Over Calculation
+## Carry-Over Calculation
 ```
 LotterySix:
   # Choose carry-over fund calculation mode
