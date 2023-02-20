@@ -65,7 +65,7 @@ LotterySix:
 ```
 This controls the prize money allocation and how the prize money is calculated, it mostly **influences the top 3 tiers**.
 - With `DEFAULT`, `LowestTopPlacesPrize` refers to the total prize fund allocated to all top 3 tiers
-- With `HKJC`, `LowestTopPlacesPrize` is only given to the 1st tier (jackpot) and all other tiers only use the money from ticket sales.
+- With `HKJC`, `LowestTopPlacesPrize` is only given to the 1st tier (jackpot) and all other tiers only use the money from ticket sales. Therefore, if you don't have a lot of ticket sales, this mode wouldn't work very well
 
 You can again use the [LotterySix Calculator](https://loohpjames.com/lotterysixcal/), input your `PricePerBet` and `NumberOfChoices` then click the **Recommended Lowest Top Prize Cal.**, it will suggest a good `LowestTopPlacesPrize` for you.<br>
 For more information on how prize calculation works, [you can read this page](https://github.com/LOOHP/LotterySix/wiki/LotterySix-Draw-&-Prizes-Explanation).
