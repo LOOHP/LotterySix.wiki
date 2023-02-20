@@ -70,7 +70,7 @@ This controls the prize money allocation and how the prize money is calculated, 
 You can again use the [LotterySix Calculator](https://loohpjames.com/lotterysixcal/), input your `PricePerBet` and `NumberOfChoices` then click the **Recommended Lowest Top Prize Cal.**, it will suggest a good `LowestTopPlacesPrize` for you.<br>
 For more information on how prize calculation works, [you can read this page](https://github.com/LOOHP/LotterySix/wiki/LotterySix-Draw-&-Prizes-Explanation).
 
-### Carry Over Mode
+### Carry-Over Calculation
 ```
 LotterySix:
   # Choose carry-over fund calculation mode
