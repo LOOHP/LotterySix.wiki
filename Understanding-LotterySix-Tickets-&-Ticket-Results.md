@@ -1,0 +1,47 @@
+## Overview
+In these examples, a **Unit Bet** is assumed to be **$10** with the **Partial Unit Investment** being **$5**.<br>
+Slash Command responses on Discord are written in the same way.
+
+## Bought Tickets
+These are the formatting used when viewing your bets for the upcoming draw.
+### Single Entry
+![i](https://imgur.com/YADNAtJ.png)
+- **A:** Six Selected Numbers
+- **B:** Total Price Paid
+- **C:** The Unit of Investment
+
+### Multiple Entry
+![i](https://imgur.com/bCmQgjE.png)
+- **A:** Seven or More Selected Numbers
+- **B:** Total Price Paid
+- **C:** The Unit of Investment
+
+### Banker Entry
+![i](https://imgur.com/lA7DMAS.png)
+- **A:** One to Five Banker Numbers
+- **B:** Two or More Selected Numbers
+- **C:** Total Price Paid
+- **D:** The Unit of Investment
+
+### Bulk Entry
+![i](https://imgur.com/Zw8caej.png)
+- **A:** Multiple Sets of Six Selected Numbers
+- **B:** Total Price Paid
+- **C:** The Unit of Investment
+
+## Ticket Results
+These are the formatting used when viewing the results of your bets for previous draws.
+### Single Entry
+![i](https://imgur.com/cvj5WPL.png)
+- **A:** The Winning Drawn Numbers
+- **B:** Six Selected Numbers
+- **C:** Winning Prize Tier & Amount Won
+- **D:** The Unit of Investment
+
+### Combination Entry
+![i](https://imgur.com/7G221XJ.png)
+- **A:** The Winning Drawn Numbers
+- **B:** Seven or More Selected Numbers
+- **C:** Winning Combination Within the Selected Numbers
+- **D:** Winning Prize Tier & Amount Won
+- **E:** The Unit of Investment
