@@ -12,26 +12,26 @@ These are the formatting used when viewing your bets for the upcoming draw.
 ### Single Entry
 ![i](https://imgur.com/YADNAtJ.png)
 - **A:** Six Selected Numbers
-- **B:** Total Price Paid
+- **B:** Total Price of the Ticket
 - **C:** The Unit of Investment
 
 ### Multiple Entry
 ![i](https://imgur.com/KcTslTw.png)
 - **A:** Seven or More Selected Numbers
-- **B:** Total Price Paid
+- **B:** Total Price of the Ticket
 - **C:** The Unit of Investment
 
 ### Banker Entry
 ![i](https://imgur.com/lA7DMAS.png)
 - **A:** One to Five Banker Numbers
 - **B:** Two or More Selected Numbers
-- **C:** Total Price Paid
+- **C:** Total Price of the Ticket
 - **D:** The Unit of Investment
 
 ### Bulk Entry
 ![i](https://imgur.com/Zw8caej.png)
 - **A:** Multiple Sets of Six Selected Numbers
-- **B:** Total Price Paid
+- **B:** Total Price of the Ticket
 - **C:** The Unit of Investment
 
 ## Ticket Results
