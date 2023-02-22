@@ -11,7 +11,7 @@ These are the formatting used when viewing your bets for the upcoming draw.
 - **C:** The Unit of Investment
 
 ### Multiple Entry
-![i](https://imgur.com/bCmQgjE.png)
+![i](https://imgur.com/KcTslTw.png)
 - **A:** Seven or More Selected Numbers
 - **B:** Total Price Paid
 - **C:** The Unit of Investment
