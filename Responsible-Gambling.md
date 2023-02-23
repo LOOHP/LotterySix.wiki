@@ -1,0 +1,29 @@
+## Overview
+We understand that LotterySix is introducing gambling into Minecraft and therefore we would like to dedicate a page to address the topic of **Responsible Gambling**.
+
+## Disclaimer
+**Many jurisdictions have regulations against "Game of Chance" (Such as loot boxes, or lotteries) with real-world monetary value. Please make sure your server follows those relevant regulations. LotterySix is just for fun and is not responsible for how each server uses our content.**
+
+## Reasons for Advertising Responsible Gambling
+Here are a few reasons why advertising **Responsible Gambling** is important and that server owners and admins introducing LotterySix to their servers should also consider doing so:
+
+- **Protection of minors**: Minecraft is a popular game among young players, and some of these players may not be of legal gambling age if LotterySix was instead a gambling game in the real world with real currency. Advertising responsible gambling practices can help to educate minors from engaging in gambling activities that could be harmful to their mental and financial health.
+
+- **Promotion of healthy gaming habits**: Server administrators can encourage players to approach these features in a healthy and responsible manner, avoiding excessive or impulsive gambling behaviors.
+
+- **Compliance with legal and ethical standards**: In many jurisdictions, gambling is heavily regulated to ensure that it is conducted in a fair and responsible manner. Advertising responsible gambling practices can help Minecraft server administrators comply with these legal and ethical standards, avoiding potential legal or reputational consequences.
+
+- **Positive community reputation**: By promoting responsible gambling practices, Minecraft server administrators can help to build a positive reputation for their community among both players and other stakeholders. This can attract new players, enhance player retention, and foster a sense of community spirit and responsibility.
+
+## LotterySix's Policies for Responsible Gambling
+To help promote responsible gambling and to assist server owners and admins to do so the same on their own servers, LotterySix has a few features implemented dedicated to responsible gambling.
+
+Some of the following features might be disabled or altered by individual servers, LotterySix is not responsible for any alterations to the configurations of LotterySix by a third party.
+
+- **Responsible Gambling Advertisements**: Advertisements for responsible gambling are fitted in many of LotterySix's GUI menus by default, through the default config. Players are often reminded of playing responsibly when interacting or placing bets within LotterySix.
+
+- **No Credit Betting**: A config setting controlling whether players are allowed to have their balance go into the negative is **disabled** by default. This ensures that players cannot accumulate debts because of betting losses in LotterySix games.
+
+- **Bet Amount Limit**: Players can set their own bet amount limit per round in their player preferences. This ensures that they don't overspend on placing bets in each LotterySix game. Server owners and admins can also impose server-wide bet amount limitations on some or all players if they wish to do so.
+
+- **Voluntary Betting Account Suspension**: Players can suspend their betting accounts for a set amount of time in their player preferences. During the suspension, no bets can be placed on any LotterySix games. This can help players practise self-control if they found themselves too addicted to gambling in LotterySix games.
