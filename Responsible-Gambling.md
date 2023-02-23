@@ -24,7 +24,7 @@ Some of the following features might be disabled or altered by individual server
 
 - **Clear Disclosure of Odds**: Odds for each prize tier are clearly displayed in the GUI menu within LotterySix by default, through the default config. This helps players make an informed decision on whether to participate or not.
 
-- **No Credit Betting**: A config setting controlling whether players are allowed to have their balance go into the negative is **disabled** by default. This ensures that players cannot accumulate debts because of betting losses in LotterySix games.
+- **No Credit Betting**: A config setting controlling whether players are allowed to have their balance go into the negative is *disabled* by default. This ensures that players cannot accumulate debts because of betting losses in LotterySix games.
 
 - **No Offline Betting**: Players can only check the results or their already placed bets outside of Minecraft (For example, via Discord Slash Commands). This enables greater control for server owners and admins and have placing bets in LotterySix contained only within the game.
 
