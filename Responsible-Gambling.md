@@ -27,3 +27,6 @@ Some of the following features might be disabled or altered by individual server
 - **Bet Amount Limit**: Players can set their own bet amount limit per round in their player preferences. This ensures that they don't overspend on placing bets in each LotterySix game. Server owners and admins can also impose server-wide bet amount limitations on some or all players if they wish to do so.
 
 - **Voluntary Betting Account Suspension**: Players can suspend their betting accounts for a set amount of time in their player preferences. During the suspension, no bets can be placed on any LotterySix games. This can help players practise self-control if they found themselves too addicted to gambling in LotterySix games.
+
+## Just For Fun vs Problem Gambling
+LotterySix or gambling in general is meant to be an activity just for fun! If playing isn't fun but stressful for you or another player you know, it might be an indicator of a case of [**Problem Gambling**](https://www.google.com/search?q=problem+gambling). We encourage you to seek or to encourage said player you know to seek a professional for help.
