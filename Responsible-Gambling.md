@@ -18,7 +18,7 @@ Here are a few reasons why advertising **Responsible Gambling** is important and
 ## LotterySix's Policies for Responsible Gambling
 To help promote responsible gambling and to assist server owners and admins to do so the same on their own servers, LotterySix has a few features implemented dedicated to responsible gambling.
 
-Some of the following features might be disabled or altered by individual servers, LotterySix is not responsible for any alterations to the configurations of LotterySix by a third party.
+Some of the following features might be disabled or altered by individual servers. LotterySix is not responsible for any alterations to the configurations of LotterySix by a third party.
 
 - **Responsible Gambling Advertisements**: Advertisements for responsible gambling are fitted in many of LotterySix's GUI menus by default, through the default config. Players are often reminded of playing responsibly when interacting or placing bets within LotterySix.
 
