@@ -29,5 +29,7 @@ Some of the following features might be disabled or altered by individual server
 - **Voluntary Betting Account Suspension**: Players can suspend their betting accounts for a set amount of time in their player preferences. During the suspension, no bets can be placed on any LotterySix games. This can help players practise self-control if they found themselves too addicted to gambling in LotterySix games.
 
 ## Just For Fun vs Problem Gambling
-LotterySix or gambling in general is meant to be an activity just for fun as a form of entertainment!<br>
-If playing isn't fun but stressful for you or another player you know, and yet you or they still gamble in excess, it might be an indicator of a case of [**Problem Gambling**](https://www.google.com/search?q=problem+gambling). We encourage you to seek or to encourage said player you know to seek a professional for help.
+LotterySix or gambling in general is meant to be an activity just for fun as a form of entertainment!
+
+If playing isn't fun but stressful for you or another player you know, and yet you or they still gamble in excess, it might be an indicator of a case of [**Problem Gambling**](https://www.google.com/search?q=problem+gambling).<br>
+We encourage you to seek or to encourage said player you know to seek a professional for help.
