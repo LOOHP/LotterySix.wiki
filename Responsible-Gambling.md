@@ -31,5 +31,5 @@ Some of the following features might be disabled or altered by individual server
 ## Just For Fun vs Problem Gambling
 LotterySix or gambling in general is meant to be an activity just for fun as a form of entertainment!
 
-If playing isn't fun but stressful for you or another player you know, and yet you or they still gamble in excess, it might be an indicator of a case of [**Problem Gambling**](https://www.google.com/search?q=problem+gambling).<br>
+If playing isn't fun but stressful for you or another player you know, and yet you or they still gamble in excess, unable or unwilling to take a break from gambling, it might be an indicator of a case of [**Problem Gambling**](https://www.google.com/search?q=problem+gambling).<br>
 We encourage you to seek or to encourage said player you know to seek a professional for help.
