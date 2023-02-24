@@ -2,7 +2,7 @@
 In these examples, a **Unit Bet** is assumed to be **$10** with the **Partial Unit Investment** being **$5**.<br>
 Slash Command responses on Discord are written in the same way.
 
-### Legend
+### Special Symbols
 - `+` is used to separate **drawn numbers** and the **special number** when expressing the **winning drawn numbers**
 - `>` is used to separate **bankers** and **selected numbers** when expressing **banker entries**
 - `/` is used to separate **different sets of chosen numbers** when expressing **bulk entries**
