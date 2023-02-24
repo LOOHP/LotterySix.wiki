@@ -7,8 +7,8 @@ Slash Command responses on Discord are written in the same way.
 - `>` is used to separate **bankers** and **selected numbers** when expressing **banker entries**
 - `/` is used to separate **different sets of chosen numbers** when expressing **bulk entries** (1 ticket with multiple rows of number sets)
 
-## Bought Tickets
-These are the formatting used when viewing your bets for the upcoming draw.
+## Playable Tickets
+These are the formatting used when viewing your bets **for the upcoming draw**.
 ### Single Entry
 ![i](https://imgur.com/YADNAtJ.png)
 - **A:** Six Selected Numbers
@@ -34,8 +34,8 @@ These are the formatting used when viewing your bets for the upcoming draw.
 - **B:** Total Price of the Ticket
 - **C:** The Unit of Investment
 
-## Ticket Results
-These are the formatting used when viewing the results of your bets for previous draws.
+## Result Tickets
+These are the formatting used when viewing the **results of your bets for previous draws**.
 ### Single Entry
 ![i](https://imgur.com/cvj5WPL.png)
 - **A:** The Winning Drawn Numbers
