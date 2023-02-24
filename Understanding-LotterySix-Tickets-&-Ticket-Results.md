@@ -44,9 +44,17 @@ These are the formatting used when viewing the results of your bets for previous
 - **D:** The Unit of Investment
 
 ### Combination Entry
-![i](https://imgur.com/7G221XJ.png)
+![i](https://imgur.com/KsEV4SF.png)
 - **A:** The Winning Drawn Numbers
 - **B:** Seven or More Selected Numbers
-- **C:** Winning Combination Within the Selected Numbers
-- **D:** Winning Prize Tier & Amount Won
+- **C:** Highest Winning Prize Tier & Total Amount Won
+- **D:** Amount Won for Each Prize Tier
+- **E:** The Unit of Investment
+
+### Bulk Entry
+![i](https://imgur.com/B5qlZzf.png)
+- **A:** The Winning Drawn Numbers
+- **B:** Seven or More Selected Numbers
+- **C:** Highest Winning Prize Tier & Total Amount Won
+- **D:** Prize Tier & Amount Won for That Specific Number Set
 - **E:** The Unit of Investment
