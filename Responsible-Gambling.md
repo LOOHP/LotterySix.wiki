@@ -26,8 +26,6 @@ Some of the following features might be disabled or altered by individual server
 
 - **No Credit Betting**: A config setting controlling whether players are allowed to have their balance go into the negative is *disabled* by default. This ensures that players cannot accumulate debts because of betting losses in LotterySix games.
 
-- **No Offline Betting**: Players can only check the results or their already placed bets outside of Minecraft (For example, via Discord Slash Commands). This enables greater control for server owners and admins and have placing bets in LotterySix contained only within the game.
-
 - **Bet Amount Limit**: Players can set their own bet amount limit per round in their player preferences. This ensures that they don't overspend on placing bets in each LotterySix game. Server owners and admins can also impose server-wide bet amount limitations on some or all players if they wish to do so.
 
 - **Voluntary Betting Account Suspension**: Players can suspend their betting accounts for a set amount of time in their player preferences. During the suspension, no bets can be placed on any LotterySix games. This can help players practise self-control if they found themselves too addicted to gambling in LotterySix games.
