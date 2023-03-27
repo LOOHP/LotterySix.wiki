@@ -7,7 +7,7 @@ Players need **sufficient balance** in their **Betting Account** in order to pla
 ## Inputting Bet Numbers
 The `<bet-number>` argument in the Slash Command might seem confusing, here is how it works for each bet entry type.
 
-**Numbers cannot be chosen more than one in one set of bet numbers.**
+**The same number cannot be chosen more than one in one set of bet numbers.**
 
 ### Single Entry
 Format: `<Number> <Number> <Number> <Number> <Number> <Number>`
