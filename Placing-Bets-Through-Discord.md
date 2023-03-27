@@ -2,12 +2,12 @@
 Through the use of the `/placebet <bet-numbers>` Slash Command, players can submit bets through discord without being online on the server. This article will guide users on how to use this powerful feature.
 
 ## Prerequisite
-Players need **sufficient balance** in their **Betting Account** in order to place bets. To do that, players can deposit money from their in-game account into their betting account through the **LotterySix Main Menu** in-game.
+Players need **sufficient balance** in their **Betting Account** in order to place bets. To do that, players can deposit money from their in-game account into their betting account through the **LotterySix Main Menu** in-game. After that, they will be able to submit bets no matter whether they are online or not through discord.
 
 ## Inputting Bet Numbers
 The `<bet-number>` argument in the Slash Command might seem confusing, here is how it works for each bet entry type.
 
-**The same number cannot be chosen more than one in one set of bet numbers.**
+**The same number cannot be chosen more than once in one set of bet numbers.**
 
 ### Single Entry
 Format: `<Number> <Number> <Number> <Number> <Number> <Number>`
@@ -54,5 +54,5 @@ Format: `RAN/<BankerSize>/<SelectionSize>/<Count>`<br>
 *\*Banker Size must be between 1 - 5 (inclusive)*<br>
 *\*Count must be one of the following: 1, 2, 5, 10*
 
-For example, if you want to purchase 1 random multiple entries all containing 2 bankers and 7 selections each,<br>
+For example, if you want to purchase 1 random multiple entry all containing 2 bankers and 7 selections each,<br>
 the command would be `/placebet RAN/2/7/1`
