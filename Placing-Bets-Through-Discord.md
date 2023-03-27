@@ -10,20 +10,20 @@ The `<bet-number>` argument in the Slash Command might seem confusing, here is h
 **The same number cannot be chosen more than once in one set of bet numbers.**
 
 ### Single Entry
-Format: `<Number> <Number> <Number> <Number> <Number> <Number>`
+**Format: `<Number> <Number> <Number> <Number> <Number> <Number>`**
 
 For example, if you want to choose the numbers **3 12 17 23 32 36**,<br>
 the command would be `/placebet 3 12 17 23 32 36`
 
 ### Multiple Entry
-Format: `<Number> <Number> <Number> <Number> <Number> <Number> <Number> [Number...]`<br>
+**Format: `<Number> <Number> <Number> <Number> <Number> <Number> <Number> [Number...]`**<br>
 *\*There must be at least 7 numbers*
 
 For example, if you want to choose the numbers **3 5 12 17 20 21 23 32 36 37 39**,<br>
 the command would be `/placebet 3 5 12 17 20 21 23 32 36 37 39`
 
 ### Banker Entry
-Format: `<BankerNumber> [BankerNumber...] > <SelectionNumber> [SelectionNumber...]`<br>
+**Format: `<BankerNumber> [BankerNumber...] > <SelectionNumber> [SelectionNumber...]`**<br>
 *\*There must be at least 7 numbers in total (including both bankers and selections)*<br>
 *\*The number of bankers must be between 1 - 5 (inclusive)*
 
@@ -34,14 +34,14 @@ the command would be `/placebet 3 17 20 > 1 6 12 39`
 You can place random entry bets exactly the way you could in-game, here is how it works for each bet entry type.
 
 ### Random Single Entry
-Format: `RAN/<Count>`<br>
+**Format: `RAN/<Count>`**<br>
 *\*Count must be one of the following: 1, 2, 5, 10, 20, 40, 50, 100*
 
 For example, if you want to purchase 10 random single entries,<br>
 the command would be `/placebet RAN/10`
 
 ### Random Multiple Entry
-Format: `RAN/<NumbersSize>/<Count>`<br>
+**Format: `RAN/<NumbersSize>/<Count>`**<br>
 *\*Numbers Size must be at least 7*<br>
 *\*Count must be one of the following: 1, 2, 5, 10*
 
@@ -49,7 +49,7 @@ For example, if you want to purchase 5 random multiple entries all containing 11
 the command would be `/placebet RAN/11/5`
 
 ### Random Banker Entry
-Format: `RAN/<BankerSize>/<SelectionSize>/<Count>`<br>
+**Format: `RAN/<BankerSize>/<SelectionSize>/<Count>`**<br>
 *\*There must be at least 7 numbers in total (including both Banker Size and Selection Size)*<br>
 *\*Banker Size must be between 1 - 5 (inclusive)*<br>
 *\*Count must be one of the following: 1, 2, 5, 10*
