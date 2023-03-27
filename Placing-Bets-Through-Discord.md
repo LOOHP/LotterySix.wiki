@@ -42,7 +42,7 @@ the command would be `/placebet RAN/10`
 
 ### Random Multiple Entry
 Format: `RAN/<NumbersSize>/<Count>`<br>
-*\*Numbers Size must be at least 7*
+*\*Numbers Size must be at least 7*<br>
 *\*Count must be one of the following: 1, 2, 5, 10*
 
 For example, if you want to purchase 5 random multiple entries all containing 11 numbers each,<br>
