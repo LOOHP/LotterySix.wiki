@@ -13,14 +13,14 @@ The `<bet-number>` argument in the Slash Command might seem confusing, here is h
 **Format: `<Number> <Number> <Number> <Number> <Number> <Number>`**
 
 For example, if you want to choose the numbers **3 12 17 23 32 36**,<br>
-the command would be `/placebet 3 12 17 23 32 36`
+the command would be **`/placebet 3 12 17 23 32 36`**
 
 ### Multiple Entry
 **Format: `<Number> <Number> <Number> <Number> <Number> <Number> <Number> [Number...]`**<br>
 *\*There must be at least 7 numbers*
 
 For example, if you want to choose the numbers **3 5 12 17 20 21 23 32 36 37 39**,<br>
-the command would be `/placebet 3 5 12 17 20 21 23 32 36 37 39`
+the command would be **`/placebet 3 5 12 17 20 21 23 32 36 37 39`**
 
 ### Banker Entry
 **Format: `<BankerNumber> [BankerNumber...] > <SelectionNumber> [SelectionNumber...]`**<br>
@@ -28,7 +28,7 @@ the command would be `/placebet 3 5 12 17 20 21 23 32 36 37 39`
 *\*The number of bankers must be between 1 - 5 (inclusive)*
 
 For example, if you want to choose the numbers **3 17 20** as **bankers** and the numbers **1 6 12 39** as selections,<br>
-the command would be `/placebet 3 17 20 > 1 6 12 39`
+the command would be **`/placebet 3 17 20 > 1 6 12 39`**
 
 ## Random Entry
 You can place random entry bets exactly the way you could in-game, here is how it works for each bet entry type.
@@ -38,7 +38,7 @@ You can place random entry bets exactly the way you could in-game, here is how i
 *\*Count must be one of the following: 1, 2, 5, 10, 20, 40, 50, 100*
 
 For example, if you want to purchase 10 random single entries,<br>
-the command would be `/placebet RAN/10`
+the command would be **`/placebet RAN/10`**
 
 ### Random Multiple Entry
 **Format: `RAN/<NumbersSize>/<Count>`**<br>
@@ -46,7 +46,7 @@ the command would be `/placebet RAN/10`
 *\*Count must be one of the following: 1, 2, 5, 10*
 
 For example, if you want to purchase 5 random multiple entries all containing 11 numbers each,<br>
-the command would be `/placebet RAN/11/5`
+the command would be **`/placebet RAN/11/5`**
 
 ### Random Banker Entry
 **Format: `RAN/<BankerSize>/<SelectionSize>/<Count>`**<br>
@@ -55,4 +55,4 @@ the command would be `/placebet RAN/11/5`
 *\*Count must be one of the following: 1, 2, 5, 10*
 
 For example, if you want to purchase 1 random multiple entry all containing 2 bankers and 7 selections each,<br>
-the command would be `/placebet RAN/2/7/1`
+the command would be **`/placebet RAN/2/7/1`**
