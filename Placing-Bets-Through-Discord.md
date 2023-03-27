@@ -51,7 +51,7 @@ the command would be `/placebet RAN/11/5`
 ### Random Banker Entry
 Format: `RAN/<BankerSize>/<SelectionSize>/<Count>`<br>
 *\*There must be at least 7 numbers in total (including both Banker Size and Selection Size)*<br>
-*\*Banker Size must be between 1 - 5 (inclusive)*
+*\*Banker Size must be between 1 - 5 (inclusive)*<br>
 *\*Count must be one of the following: 1, 2, 5, 10*
 
 For example, if you want to purchase 1 random multiple entries all containing 2 bankers and 7 selections each,<br>
