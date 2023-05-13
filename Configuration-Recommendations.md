@@ -90,3 +90,6 @@ This controls how money is carry-over to the next round of LotterySix if there a
 For example, if the `LowestTopPlacesPrize` is $8,000,000 and the turnover (after tax) is $1,000 and no one wins any prizes.<br>
 If on `DEFAULT` mode, all $8,000,000 + $1,000 will be carried over. Whereas in `ONLY_TICKET_SALES` mode, only $1,000 will be carried over.<br>
 For more information on how prize calculation works, [you can read this page](https://github.com/LOOHP/LotterySix/wiki/LotterySix-Draw-&-Prizes-Explanation).
+
+## Config Placeholders
+You may check out [this page](https://github.com/LOOHP/LotterySix/wiki/Config-Placeholders) for available placeholders in specific config fields related to the GUI text or chat display messages.
