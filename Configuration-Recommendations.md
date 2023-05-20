@@ -5,8 +5,8 @@ An interactive calculator for prize allocation, prize qualification, chance and 
 
 ## Config in Different Languages
 Note that configs in languages **other than English** might be out of date.
-- [English (Official)](https://github.com/LOOHP/LotterySix/blob/main/src/main/resources/config.yml/)
-- [中文](https://github.com/LOOHP/LotterySix/blob/main/lang/config_zh_hk.yml)
+- [English [Official]](https://github.com/LOOHP/LotterySix/blob/main/src/main/resources/config.yml/)
+- [中文 (香港)](https://github.com/LOOHP/LotterySix/blob/main/lang/config_zh_hk.yml)
 
 ## Overview
 Recommendations made on this page are related to the `LotterySix` section of the config, they are the main settings for your LotterSix games.
