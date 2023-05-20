@@ -3,7 +3,7 @@ An interactive calculator for prize allocation, prize qualification, chance and 
 - [English](https://loohpjames.com/lotterysixcal/en/)
 - [中文](https://loohpjames.com/lotterysixcal/ch/)
 
-## Config in Different Languages
+## Configs in Different Languages
 Note that configs in languages **other than English** might be out of date.
 - [English [Official]](https://github.com/LOOHP/LotterySix/blob/main/src/main/resources/config.yml/)
 - [中文 (香港)](https://github.com/LOOHP/LotterySix/blob/main/lang/config_zh_hk.yml)
