@@ -98,7 +98,7 @@ Example: If two bankers 1 and 2 with leg numbers 3,4,5,6 and 7 are selected, the
 
 ### Random Entry
 No idea what numbers to pick?<br>
-Let the computer pick 6 random numbers for you!
+Let the computer pick random numbers for you!
 
 ## Entry Investment Tables
 ### Multiple Entry
