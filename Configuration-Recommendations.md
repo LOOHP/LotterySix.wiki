@@ -80,7 +80,7 @@ You can again use the [LotterySix Calculator](https://loohpjames.com/lotterysixc
 For more information on how prize calculation works, [you can read this page](https://github.com/LOOHP/LotterySix/wiki/LotterySix-Draw-&-Prizes-Explanation).
 
 ## Carry-Over Calculation
-```
+```yaml
 LotterySix:
   # Choose carry-over fund calculation mode
   # The difference between DEFAULT & ONLY_TICKET_SALES is that the for
