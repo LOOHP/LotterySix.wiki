@@ -73,7 +73,7 @@ LotterySix:
   PrizeCalculationMode: UNREALISTIC_FOR_FUN
 ```
 This controls the prize money allocation and how the prize money is calculated, it mostly **influences the top 3 tiers**.
-- With `UNREALISTIC_FOR_FUN` *(Named `DEFAULT` on legacy versions)*, `LowestTopPlacesPrize` refers to the total prize fund allocated to all top 3 tiers
+- With `UNREALISTIC_FOR_FUN` *(Named `DEFAULT` before version `1.10.17.1`)*, `LowestTopPlacesPrize` refers to the total prize fund allocated to all top 3 tiers
 - With `HKJC`, `LowestTopPlacesPrize` is only given to the 1st tier (jackpot) and all other tiers only use the money from ticket sales. Therefore, if you don't have a lot of ticket sales, this mode wouldn't work very well
 
 You can again use the [LotterySix Calculator](https://loohpjames.com/lotterysixcal/), input your `PricePerBet` and `NumberOfChoices` then click the **Recommended Lowest Top Prize Cal.**, it will suggest a good `LowestTopPlacesPrize` for you.<br>
@@ -90,7 +90,7 @@ LotterySix:
 ```
 This controls how money is carry-over to the next round of LotterySix if there are turnovers left not given out as prize money.
 - With `ONLY_TICKET_SALES`, the `LowestTopPlacesPrize` **will be removed from the leftovers** before carrying over to the next round.
-- With `PRIZE_AND_SALES` *(Named `DEFAULT` on legacy versions)*, all of the leftovers **including the `LowestTopPlacesPrize`** will be carried over
+- With `PRIZE_AND_SALES` *(Named `DEFAULT` before version `1.10.17.1`)*, all of the leftovers **including the `LowestTopPlacesPrize`** will be carried over
 
 For example, if the `LowestTopPlacesPrize` is $8,000,000 and the turnover (after tax) is $1,000 and no one wins any prizes.<br>
 If on `DEFAULT` mode, all $8,000,000 + $1,000 will be carried over. Whereas in `ONLY_TICKET_SALES` mode, only $1,000 will be carried over.<br>
