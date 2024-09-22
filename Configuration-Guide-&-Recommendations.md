@@ -14,17 +14,17 @@ Recommendations made on this page are related to the `LotterySix` section of the
 ## Scheduling Games
 ```yaml
 LotterySix:
-  #CornJob expression, https://crontab.guru/
-  #How often should the lottery run
-  #Put "Never" to never run automatically
+  # CornJob expression, https://crontab.guru/
+  # How often should the lottery run
+  # Put "Never" to never run automatically
   RunInterval: "0 22 * * 2,4,6"
   TimeZone: "Asia/Hong_Kong"
-  #How long before the lottery runs after it had started
-  #Setting this to a negative value refers to
-  #N seconds before the next scheduled round
-  #If RunInterval is "Never",
-  #A negative value will be treated as positive
-  #This is in seconds
+  # How long before the lottery runs after it had started
+  # Setting this to a negative value refers to
+  # N seconds before the next scheduled round
+  # If RunInterval is "Never",
+  # A negative value will be treated as positive
+  # This is in seconds
   BetsAcceptDuration: -1800
 ```
 These three settings control how LotterySix games are automatically scheduled. For the list of timezones, [click here](https://garygregory.wordpress.com/2013/06/18/what-are-the-java-timezone-ids/).<br>
