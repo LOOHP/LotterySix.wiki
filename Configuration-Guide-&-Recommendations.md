@@ -18,6 +18,7 @@ LotterySix:
   # How often should the lottery run
   # Put "Never" to never run automatically
   RunInterval: "0 22 * * 2,4,6"
+  #Timezone to be used for RunInterval, https://loohpjames.com/timezone/
   TimeZone: "Asia/Hong_Kong"
   # How long before the lottery runs after it had started
   # Setting this to a negative value refers to
@@ -27,7 +28,7 @@ LotterySix:
   # This is in seconds
   BetsAcceptDuration: -1800
 ```
-These three settings control how LotterySix games are automatically scheduled. For the list of timezones, [click here](https://garygregory.wordpress.com/2013/06/18/what-are-the-java-timezone-ids/).<br>
+These three settings control how LotterySix games are automatically scheduled. For the list of timezones, [click here](https://loohpjames.com/timezone/).<br>
 `RunInterval` is at what time a new game should begin accepting bets, provided that no game is already running. Use [this handy tool](https://crontab.guru/) to help you create your cron expression.<br>
 `BetsAcceptDuration` is a bit more complicated, it is as follows:
 - If it is a **positive value**, it refers to **how many seconds should a game last after it began until it is closed and the number draw begins**
